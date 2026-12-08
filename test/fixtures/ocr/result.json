@@ -1,0 +1,7 @@
+{
+ "images": 30,
+ "pillar_correct": 30,
+ "floor_images": 21,
+ "floor_correct": 21,
+ "avg_ms": 50
+}

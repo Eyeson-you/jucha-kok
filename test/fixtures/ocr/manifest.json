@@ -1,0 +1,572 @@
+[
+ {
+  "file": "case-00.jpg",
+  "floor": "B2",
+  "code": "C-2",
+  "params": {
+   "floor": "B2",
+   "code": "C-2",
+   "band": "#C8372D",
+   "ink": "#ffffff",
+   "ry": -5,
+   "rz": -3.8,
+   "tx": -6,
+   "blur": 0.37,
+   "light": 0.86,
+   "dark": 0.41,
+   "lx": 66,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-01.jpg",
+  "floor": "B1",
+  "code": "H-13",
+  "params": {
+   "floor": "B1",
+   "code": "H-13",
+   "band": "#23936A",
+   "ink": "#ffffff",
+   "ry": 8,
+   "rz": -2.9,
+   "tx": -88,
+   "blur": 1.15,
+   "light": 0.65,
+   "dark": 0.44,
+   "lx": 53,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-02.jpg",
+  "floor": "B1",
+  "code": "C-2",
+  "params": {
+   "floor": "B1",
+   "code": "C-2",
+   "band": "#C8372D",
+   "ink": "#ffffff",
+   "ry": -4,
+   "rz": -2.8,
+   "tx": -81,
+   "blur": 1.32,
+   "light": 0.64,
+   "dark": 0.26,
+   "lx": 51,
+   "layout": "row"
+  }
+ },
+ {
+  "file": "case-03.jpg",
+  "floor": null,
+  "code": "E-11",
+  "params": {
+   "floor": "",
+   "code": "E-11",
+   "band": "#E07A1F",
+   "ink": "#ffffff",
+   "ry": -5,
+   "rz": -2.0,
+   "tx": 4,
+   "blur": 0.23,
+   "light": 0.74,
+   "dark": 0.46,
+   "lx": 28,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-04.jpg",
+  "floor": "B1",
+  "code": "F-9",
+  "params": {
+   "floor": "B1",
+   "code": "F-9",
+   "band": "#7A4FB5",
+   "ink": "#ffffff",
+   "ry": 23,
+   "rz": 3.9,
+   "tx": -51,
+   "blur": 0.2,
+   "light": 0.89,
+   "dark": 0.46,
+   "lx": 36,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-05.jpg",
+  "floor": "B2",
+  "code": "F-5",
+  "params": {
+   "floor": "B2",
+   "code": "F-5",
+   "band": "#23936A",
+   "ink": "#ffffff",
+   "ry": 22,
+   "rz": 3.5,
+   "tx": 30,
+   "blur": 0.92,
+   "light": 0.99,
+   "dark": 0.38,
+   "lx": 67,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-06.jpg",
+  "floor": "B1",
+  "code": "C-5",
+  "params": {
+   "floor": "B1",
+   "code": "C-5",
+   "band": "#ECEDE8",
+   "ink": "#1d2a26",
+   "ry": -20,
+   "rz": -5.0,
+   "tx": -89,
+   "blur": 0.62,
+   "light": 0.63,
+   "dark": 0.33,
+   "lx": 39,
+   "layout": "row"
+  }
+ },
+ {
+  "file": "case-07.jpg",
+  "floor": null,
+  "code": "F-4",
+  "params": {
+   "floor": "",
+   "code": "F-4",
+   "band": "#23936A",
+   "ink": "#ffffff",
+   "ry": -15,
+   "rz": -3.9,
+   "tx": -84,
+   "blur": 0.57,
+   "light": 0.86,
+   "dark": 0.36,
+   "lx": 37,
+   "layout": "row"
+  }
+ },
+ {
+  "file": "case-08.jpg",
+  "floor": "B2",
+  "code": "B-6",
+  "params": {
+   "floor": "B2",
+   "code": "B-6",
+   "band": "#C8372D",
+   "ink": "#ffffff",
+   "ry": 25,
+   "rz": 1.8,
+   "tx": 114,
+   "blur": 1.06,
+   "light": 0.74,
+   "dark": 0.28,
+   "lx": 35,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-09.jpg",
+  "floor": "B2",
+  "code": "C-4",
+  "params": {
+   "floor": "B2",
+   "code": "C-4",
+   "band": "#2D7FC1",
+   "ink": "#ffffff",
+   "ry": -20,
+   "rz": -4.6,
+   "tx": -116,
+   "blur": 1.23,
+   "light": 0.77,
+   "dark": 0.32,
+   "lx": 40,
+   "layout": "row"
+  }
+ },
+ {
+  "file": "case-10.jpg",
+  "floor": "B2",
+  "code": "H-1",
+  "params": {
+   "floor": "B2",
+   "code": "H-1",
+   "band": "#23936A",
+   "ink": "#ffffff",
+   "ry": 13,
+   "rz": 4.2,
+   "tx": 120,
+   "blur": 0.54,
+   "light": 0.95,
+   "dark": 0.33,
+   "lx": 59,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-11.jpg",
+  "floor": null,
+  "code": "F-15",
+  "params": {
+   "floor": "",
+   "code": "F-15",
+   "band": "#2D7FC1",
+   "ink": "#ffffff",
+   "ry": 6,
+   "rz": 4.0,
+   "tx": 35,
+   "blur": 1.1,
+   "light": 0.62,
+   "dark": 0.27,
+   "lx": 53,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-12.jpg",
+  "floor": "B1",
+  "code": "F-6",
+  "params": {
+   "floor": "B1",
+   "code": "F-6",
+   "band": "#2D7FC1",
+   "ink": "#ffffff",
+   "ry": 7,
+   "rz": 1.7,
+   "tx": -41,
+   "blur": 1.42,
+   "light": 1.02,
+   "dark": 0.34,
+   "lx": 54,
+   "layout": "row"
+  }
+ },
+ {
+  "file": "case-13.jpg",
+  "floor": "B1",
+  "code": "G-16",
+  "params": {
+   "floor": "B1",
+   "code": "G-16",
+   "band": "#ECEDE8",
+   "ink": "#1d2a26",
+   "ry": -7,
+   "rz": -3.3,
+   "tx": -74,
+   "blur": 0.15,
+   "light": 1.02,
+   "dark": 0.25,
+   "lx": 37,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-14.jpg",
+  "floor": "B2",
+  "code": "C-8",
+  "params": {
+   "floor": "B2",
+   "code": "C-8",
+   "band": "#2D7FC1",
+   "ink": "#ffffff",
+   "ry": -3,
+   "rz": -4.6,
+   "tx": 54,
+   "blur": 1.11,
+   "light": 0.8,
+   "dark": 0.29,
+   "lx": 36,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-15.jpg",
+  "floor": "B1",
+  "code": "B-11",
+  "params": {
+   "floor": "B1",
+   "code": "B-11",
+   "band": "#23936A",
+   "ink": "#ffffff",
+   "ry": -16,
+   "rz": 1.2,
+   "tx": 111,
+   "blur": 0.02,
+   "light": 0.82,
+   "dark": 0.22,
+   "lx": 62,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-16.jpg",
+  "floor": "B1",
+  "code": "D-10",
+  "params": {
+   "floor": "B1",
+   "code": "D-10",
+   "band": "#E07A1F",
+   "ink": "#ffffff",
+   "ry": 16,
+   "rz": 1.6,
+   "tx": 102,
+   "blur": 1.3,
+   "light": 0.69,
+   "dark": 0.31,
+   "lx": 49,
+   "layout": "row"
+  }
+ },
+ {
+  "file": "case-17.jpg",
+  "floor": null,
+  "code": "G-13",
+  "params": {
+   "floor": "",
+   "code": "G-13",
+   "band": "#23936A",
+   "ink": "#ffffff",
+   "ry": -10,
+   "rz": -4.0,
+   "tx": 75,
+   "blur": 0.24,
+   "light": 0.9,
+   "dark": 0.53,
+   "lx": 68,
+   "layout": "row"
+  }
+ },
+ {
+  "file": "case-18.jpg",
+  "floor": "B2",
+  "code": "A-2",
+  "params": {
+   "floor": "B2",
+   "code": "A-2",
+   "band": "#7A4FB5",
+   "ink": "#ffffff",
+   "ry": 9,
+   "rz": -4.6,
+   "tx": -88,
+   "blur": 0.97,
+   "light": 1.04,
+   "dark": 0.44,
+   "lx": 35,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-19.jpg",
+  "floor": null,
+  "code": "B-3",
+  "params": {
+   "floor": "",
+   "code": "B-3",
+   "band": "#2D7FC1",
+   "ink": "#ffffff",
+   "ry": -12,
+   "rz": 1.9,
+   "tx": -72,
+   "blur": 1.12,
+   "light": 1.1,
+   "dark": 0.52,
+   "lx": 58,
+   "layout": "row"
+  }
+ },
+ {
+  "file": "case-20.jpg",
+  "floor": "B2",
+  "code": "B-14",
+  "params": {
+   "floor": "B2",
+   "code": "B-14",
+   "band": "#ECEDE8",
+   "ink": "#1d2a26",
+   "ry": -2,
+   "rz": -1.0,
+   "tx": -38,
+   "blur": 0.4,
+   "light": 0.69,
+   "dark": 0.39,
+   "lx": 40,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-21.jpg",
+  "floor": "B2",
+  "code": "C-4",
+  "params": {
+   "floor": "B2",
+   "code": "C-4",
+   "band": "#C8372D",
+   "ink": "#ffffff",
+   "ry": -4,
+   "rz": 4.2,
+   "tx": 20,
+   "blur": 1.32,
+   "light": 0.93,
+   "dark": 0.41,
+   "lx": 53,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-22.jpg",
+  "floor": "B2",
+  "code": "A-14",
+  "params": {
+   "floor": "B2",
+   "code": "A-14",
+   "band": "#E07A1F",
+   "ink": "#ffffff",
+   "ry": 7,
+   "rz": -4.2,
+   "tx": 118,
+   "blur": 0.99,
+   "light": 1.0,
+   "dark": 0.32,
+   "lx": 67,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-23.jpg",
+  "floor": "B2",
+  "code": "D-2",
+  "params": {
+   "floor": "B2",
+   "code": "D-2",
+   "band": "#7A4FB5",
+   "ink": "#ffffff",
+   "ry": -15,
+   "rz": 2.8,
+   "tx": 58,
+   "blur": 1.11,
+   "light": 0.93,
+   "dark": 0.2,
+   "lx": 29,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-24.jpg",
+  "floor": null,
+  "code": "D-15",
+  "params": {
+   "floor": "",
+   "code": "D-15",
+   "band": "#ECEDE8",
+   "ink": "#1d2a26",
+   "ry": -25,
+   "rz": 0.1,
+   "tx": -1,
+   "blur": 1.44,
+   "light": 0.88,
+   "dark": 0.32,
+   "lx": 44,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-25.jpg",
+  "floor": null,
+  "code": "B-13",
+  "params": {
+   "floor": "",
+   "code": "B-13",
+   "band": "#ECEDE8",
+   "ink": "#1d2a26",
+   "ry": 5,
+   "rz": 0.4,
+   "tx": -96,
+   "blur": 1.38,
+   "light": 0.7,
+   "dark": 0.2,
+   "lx": 28,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-26.jpg",
+  "floor": "B2",
+  "code": "E-14",
+  "params": {
+   "floor": "B2",
+   "code": "E-14",
+   "band": "#E07A1F",
+   "ink": "#ffffff",
+   "ry": -1,
+   "rz": -3.2,
+   "tx": 82,
+   "blur": 1.31,
+   "light": 0.99,
+   "dark": 0.43,
+   "lx": 66,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-27.jpg",
+  "floor": null,
+  "code": "B-6",
+  "params": {
+   "floor": "",
+   "code": "B-6",
+   "band": "#7A4FB5",
+   "ink": "#ffffff",
+   "ry": 5,
+   "rz": -2.4,
+   "tx": -34,
+   "blur": 1.18,
+   "light": 0.66,
+   "dark": 0.2,
+   "lx": 31,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-28.jpg",
+  "floor": "B1",
+  "code": "B-15",
+  "params": {
+   "floor": "B1",
+   "code": "B-15",
+   "band": "#E07A1F",
+   "ink": "#ffffff",
+   "ry": -23,
+   "rz": -3.3,
+   "tx": 38,
+   "blur": 1.52,
+   "light": 0.7,
+   "dark": 0.22,
+   "lx": 27,
+   "layout": "col"
+  }
+ },
+ {
+  "file": "case-29.jpg",
+  "floor": null,
+  "code": "B-15",
+  "params": {
+   "floor": "",
+   "code": "B-15",
+   "band": "#ECEDE8",
+   "ink": "#1d2a26",
+   "ry": 16,
+   "rz": 1.7,
+   "tx": 46,
+   "blur": 0.26,
+   "light": 0.91,
+   "dark": 0.39,
+   "lx": 54,
+   "layout": "col"
+  }
+ }
+]
