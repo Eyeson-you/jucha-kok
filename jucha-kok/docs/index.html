@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>주차콕</title>
+  <meta name="description" content="몇 층, 어느 기둥에 주차했는지 콕 집어 알려주는 주차 위치 앱. 기둥 번호를 카메라로 읽고, 찾을 때 길을 안내해요.">
+  <meta name="theme-color" content="#E4E7E1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121715" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="주차콕">
+  <meta property="og:title" content="주차콕 — 내 차는 지하 몇 층, 어느 기둥?">
+  <meta property="og:description" content="기둥 번호를 카메라로 읽어 두면, 찾으러 갈 때 층과 기둥, 가는 길을 알려줘요.">
+  <meta property="og:image" content="icons/og.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <div id="app">
+    <header class="bar" id="bar"></header>
+    <main id="view">
+      <noscript><p>주차콕은 자바스크립트가 켜져 있어야 동작해요.</p></noscript>
+    </main>
+  </div>
+  <div class="dock" id="dock" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
